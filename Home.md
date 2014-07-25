@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 [hogehoge](Home)
-![test](test.001.svg)
+![test](https://github.com/redboltz/test/wiki/test.001.svg)
 
 
-![test](quiz.png)
+![test](https://github.com/redboltz/test/wiki/quiz.png)
